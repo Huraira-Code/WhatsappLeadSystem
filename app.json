@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "b82b8b64-2c47-4407-a2b6-d8166262501e"
+      }
+    },
+    "android": {
+      "package": "com.hurairashahid.posbackend"
+    }
+  }
+}

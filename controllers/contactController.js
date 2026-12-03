@@ -15,7 +15,7 @@ export const createContact = async (req, res) => {
         } = req.body;
         console.log("create body" , req.body)
         // Validate required fields
-        if (!name || !number || !simId || !message) {
+        if (!name || !number || !simId ) {
             return res.status(400).json({
                 success: false,
                 message: "Name, number, simId, and message are required",
@@ -24,7 +24,7 @@ export const createContact = async (req, res) => {
 
         // Check if SIM exists
         const sim = await Sim.findById(simId);
-
+        console.log("sim" , sim)
         if (!sim) {
             return res.status(404).json({
                 success: false,
